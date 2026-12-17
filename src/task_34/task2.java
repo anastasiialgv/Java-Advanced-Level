@@ -1,6 +1,5 @@
-package task2;
+package task_34;
 
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
